@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+tiles/
+my_tiles/
+*.bin
+*.elf
+.DS_Store
